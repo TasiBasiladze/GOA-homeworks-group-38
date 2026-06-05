@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 2.5fr;
+    height: 729px
+}
+
+.gr1{
+    background-image: url("../images/bg-main-desktop.png");
+}
+
+.gr2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 729px;
+}
+
+img{
+    position: absolute;
+    width: 20%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;                 
+     
+}
+
+span{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+span div{
+    display: flex;
+    gap: 10px;
+}
+
+.img1{
+    top: 150px;
+    left: 210px;
+    box-shadow: 0 5px 12px rgba(63, 63, 63, 0.6);
+    border-radius: 6px;
+}
+.img2{
+    top: 350px;
+    left: 280px;
+    box-shadow: 0 5px 12px rgba(63, 63, 63, 0.6);
+    border-radius: 6px;
+}
+
+.mmyy{
+    width: 50px;
+    height: 40px;
+    
+}
+
+input{
+    border-radius: 5px;
+    border: 1px black solid;
+    outline: none;
+    padding: 10px;
+}
+
+.t{
+    width: 305px;
+    height: 40px;
+}
+
+button{
+    width: 305px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: rgb(34, 9, 48);
+    color: white;
+}
+
+.logo{
+    width: 5%;
+    top: 170px;
+    left: 235px;
+    z-index: 1;
+}
+
+.cardinfo{
+    position: absolute;
+    z-index: 1;
+    color: white;
+}
+
+#cardinfo1{
+    top: 250px;
+    left: 240px;
+    font-size: 25px;
+}
+
+#cardinfo2{
+    top: 290px;
+    left: 240px;
+    font-size: 10px;
+}
+
+#cardinfo3{
+    top: 290px;
+    left: 470px;
+    font-size: 12px;
+}
+
+#cardinfo4{
+    top: 426px;
+    left: 530px;
+    font-size: 12px;
+}
+
+label{
+    font-size: 10px;
+}
+
+.labelscontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.minilabelscontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#cvclabel{
+    position: relative;
+    left: 17px;
+}
+
+.complete{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.imgcomplete{
+    position: relative;
+}
+
+.title{
+    font-size: 20px;
+    color: rgb(34, 9, 48);;
+}
+
+.added{
+    font-size: 14px;
+    color: rgba(76, 80, 84, 0.351);
+}
+
+.error{
+    font-size: 10px;
+    color: rgb(254, 42, 42);
+}
+
+.errors{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+button:hover{
+    cursor: pointer;
+}
